@@ -1,6 +1,6 @@
-# simpari_revamp
+# SIMPARI REVAMP
 
-A new Flutter project.
+Aplikasi perpajakan daerah Kabupaten Bondowoso yang dikembangkan bersama RCE Universitas Jember.
 
 ## Getting Started
 
